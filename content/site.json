@@ -13,5 +13,37 @@
   "phone": "09225224662",
   "email": "val.ink@gmail.com",
   "instagram": "https://www.instagram.com/valenxia.ink/",
-  "bookingsOpen": true
+  "bookingsOpen": true,
+  "pricing": [
+    {
+      "item": "15x111 Floral Arm ",
+      "price": "15021"
+    },
+    {
+      "item": "full sleve shees",
+      "price": "456123"
+    }
+  ],
+  "deposit": "No refund ",
+  "faq": [
+    {
+      "q": "kupal ka ba boss",
+      "a": "Omsim"
+    },
+    {
+      "q": "Gano katagal",
+      "a": "til next year"
+    },
+    {
+      "q": "pede ba half price",
+      "a": "pukpokin ko ulo mo"
+    }
+  ],
+  "aftercare": [
+    "Tanggalin mo plstic",
+    "hugasan mo ng mainit na tubig",
+    "lagyan mo ng asin",
+    "hugasan mo na ng malamig na tubig",
+    "ibalot mo sa panyo na may asido"
+  ]
 }
