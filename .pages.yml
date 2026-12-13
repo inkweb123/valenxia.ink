@@ -1,0 +1,92 @@
+media:
+  input: uploads
+  output: /uploads
+
+content:
+  - name: gallery
+    label: Portfolio (tattoo photos)
+    type: file
+    path: content/gallery.json
+    fields:
+      - name: styles
+        label: Style filters
+        type: string
+        list: true
+      - name: items
+        label: Tattoos
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: style, label: Style (must match a style filter), type: string }
+          - { name: placement, label: Placement, type: string }
+          - { name: image, label: Fresh photo, type: image }
+          - { name: healed, label: Healed photo (optional), type: image }
+          - { name: featured, label: Show big at the top, type: boolean }
+
+  - name: flash
+    label: Flash designs
+    type: file
+    path: content/flash.json
+    fields:
+      - name: items
+        label: Designs
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Title, type: string }
+          - { name: size, label: Size, type: string }
+          - { name: price, label: Price, type: string }
+          - { name: image, label: Image, type: image }
+          - name: status
+            label: Status
+            type: select
+            options:
+              values: [Available, Claimed]
+
+  - name: site
+    label: Studio info, prices and FAQ
+    type: file
+    path: content/site.json
+    fields:
+      - { name: name, label: Studio name, type: string }
+      - { name: artist, label: Artist name, type: string }
+      - { name: tagline, label: Tagline, type: string }
+      - { name: about, label: About you, type: text }
+      - { name: artistPhoto, label: Your photo, type: image }
+      - { name: address, label: Address, type: string }
+      - { name: mapLink, label: Google Maps link, type: string }
+      - { name: mapEmbed, label: Google Maps embed link (optional), type: string }
+      - name: hours
+        label: Opening hours
+        type: object
+        list: true
+        fields:
+          - { name: days, label: Days, type: string }
+          - { name: time, label: Time, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: facebook, label: Facebook link, type: string }
+      - { name: messenger, label: Messenger link (m.me/yourpage), type: string }
+      - { name: whatsapp, label: WhatsApp number (63917...), type: string }
+      - { name: viber, label: Viber number (63917...), type: string }
+      - { name: formEndpoint, label: Formspree form link (optional), type: string }
+      - { name: bookingsOpen, label: Bookings open, type: boolean }
+      - { name: bookingNote, label: Booking note, type: string }
+      - name: pricing
+        label: Prices
+        type: object
+        list: true
+        fields:
+          - { name: item, label: Item, type: string }
+          - { name: price, label: Price, type: string }
+      - { name: deposit, label: Deposit policy, type: text }
+      - name: faq
+        label: FAQ
+        type: object
+        list: true
+        fields:
+          - { name: q, label: Question, type: string }
+          - { name: a, label: Answer, type: text }
+      - { name: aftercare, label: Aftercare steps, type: string, list: true }
