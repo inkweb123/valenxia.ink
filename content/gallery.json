@@ -1,0 +1,28 @@
+{
+  "styles": [
+    "Black & grey realism",
+    "Animals",
+    "Japanese",
+    "Floral",
+    "Red ink",
+    "Religious",
+    "Tiny tattoos"
+  ],
+  "items": [
+    {
+      "title": "Ror",
+      "style": "Animals",
+      "placement": "Arm",
+      "image": "/uploads/75711e4b-48c9-433f-a583-ba1cb084bdac-1.jpeg",
+      "healed": "/uploads/b8120413-17f7-4826-8b3d-9ad1180abbe7.jpeg",
+      "featured": false
+    },
+    {
+      "title": "Item 2",
+      "style": "Floral",
+      "placement": "Back",
+      "image": "/uploads/488b302c-3c6e-46e9-8287-cdef76b66a57.jpeg",
+      "featured": false
+    }
+  ]
+}
