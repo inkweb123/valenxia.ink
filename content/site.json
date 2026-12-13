@@ -1,0 +1,17 @@
+{
+  "name": "valenxia.ink",
+  "artist": "Pat Valencia",
+  "artistPhoto": "/uploads/903015550_18102522395639849_5912991145936989625_n.jpg",
+  "address": "pulilan, bulacan",
+  "mapLink": "https://maps.google.com/maps/search/pulilan+river+area",
+  "hours": [
+    {
+      "days": "Monday to Friday",
+      "time": "10 AM to 8 PM"
+    }
+  ],
+  "phone": "09225224662",
+  "email": "val.ink@gmail.com",
+  "instagram": "https://www.instagram.com/valenxia.ink/",
+  "bookingsOpen": true
+}
