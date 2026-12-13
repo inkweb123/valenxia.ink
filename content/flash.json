@@ -1,0 +1,18 @@
+{
+  "items": [
+    {
+      "title": "ror",
+      "size": "15x15",
+      "price": "120000",
+      "image": "/uploads/4018914e-5b32-4633-bbc9-cc1cae29babd.jpeg",
+      "status": "Available"
+    },
+    {
+      "title": "lol",
+      "size": "100x1200",
+      "price": "450000",
+      "image": "/uploads/eff6799f-68ac-4f93-8839-3e192c1766dd.jpeg",
+      "status": "Claimed"
+    }
+  ]
+}
