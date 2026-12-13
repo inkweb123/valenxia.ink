@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valenxia.ink | Realism Tattoos by Pat Valencia</title>
+<meta name="description" content="Black & grey and color realism tattoos by Pat Valencia. Portraits, animals and florals, custom drawn. Book a consultation.">
+<meta property="og:title" content="Valenxia.ink | Realism Tattoos by Pat Valencia">
+<meta property="og:description" content="Black & grey and color realism tattoos. Portraits, animals and florals, custom drawn.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="/uploads/realism-1.jpg">
+<meta name="theme-color" content="#0e0d0c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230e0d0c'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' font-style='italic' fill='%23c8a97e' text-anchor='middle'%3EV%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="brand" href="#top"><span class="brand-mark">V</span><span data-bind="name">Valenxia.ink</span></a>
+  <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+  <nav class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#flash">Flash</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#aftercare">Aftercare</a>
+    <a href="#faq">FAQ</a>
+    <a href="#book" class="btn btn-small">Book now</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-bg" id="heroBg"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Realism tattoo artist</p>
+      <h1 data-bind="artist">Pat Valencia</h1>
+      <p class="tagline" data-bind="tagline"></p>
+      <div class="hero-cta">
+        <a href="#book" class="btn">Request a booking</a>
+        <a href="#work" class="btn btn-ghost">See the work</a>
+      </div>
+      <p class="status" id="bookingStatus"></p>
+    </div>
+  </section>
+
+  <section id="work" class="section">
+    <div class="section-head">
+      <h2>Portfolio</h2>
+      <p class="muted">Tap any piece to see it up close. Look for <span class="pill-inline">Healed</span> to see how it aged.</p>
+    </div>
+    <div class="filters" id="filters" role="tablist" aria-label="Filter by style"></div>
+    <div class="grid" id="gallery"></div>
+  </section>
+
+  <section id="about" class="section about">
+    <div class="about-photo" id="aboutPhoto"></div>
+    <div>
+      <h2>About <span data-bind="artist">Pat</span></h2>
+      <p class="lead" data-bind="about"></p>
+      <ol class="steps">
+        <li><strong>Send your idea</strong><span>References, placement and size, using the form below.</span></li>
+        <li><strong>Quote and deposit</strong><span>I confirm the price and date, and your deposit secures it.</span></li>
+        <li><strong>Design</strong><span>Drawn custom for you, and reviewed together on the day.</span></li>
+        <li><strong>Session and healing</strong><span>Aftercare guide included. Send me a healed photo after 4 weeks.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="flash" class="section">
+    <div class="section-head">
+      <h2>Available flash</h2>
+      <p class="muted">Ready-made designs at a fixed price. Each is tattooed only once.</p>
+    </div>
+    <div class="flash-grid" id="flashGrid"></div>
+  </section>
+
+  <section id="pricing" class="section pricing">
+    <div>
+      <h2>Pricing</h2>
+      <p class="muted">Starting rates. Your exact quote comes after I see your idea.</p>
+      <ul class="price-list" id="priceList"></ul>
+    </div>
+    <div class="card deposit">
+      <h3>Deposit</h3>
+      <p data-bind="deposit"></p>
+      <a href="#book" class="btn btn-small">Get a quote</a>
+    </div>
+  </section>
+
+  <section id="book" class="section book">
+    <div class="section-head">
+      <h2>Request a booking</h2>
+      <p class="muted" data-bind="bookingNote"></p>
+    </div>
+    <form id="bookingForm" class="form" novalidate>
+      <div class="row">
+        <label>Full name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <div class="row">
+        <label>Mobile number<input name="phone" type="tel" autocomplete="tel"></label>
+        <label>Instagram or Facebook name<input name="social"></label>
+      </div>
+      <div class="row">
+        <label>Style
+          <select name="style" id="styleSelect"></select>
+        </label>
+        <label>Placement<input name="placement" placeholder="e.g. outer forearm" required></label>
+      </div>
+      <div class="row">
+        <label>Approximate size
+          <select name="size">
+            <option>Palm-sized (8–12 cm)</option>
+            <option>Hand to elbow (15–25 cm)</option>
+            <option>Half sleeve</option>
+            <option>Full sleeve</option>
+            <option>Back, chest or thigh piece</option>
+            <option>Not sure, help me decide</option>
+          </select>
+        </label>
+        <label>Budget (optional)<input name="budget" placeholder="e.g. ₱8,000"></label>
+      </div>
+      <label>Describe your idea<textarea name="idea" rows="5" required placeholder="What it is, who or what it's of, any meaning behind it, black & grey or color..."></textarea></label>
+      <div class="row">
+        <label>Preferred dates<input name="dates" placeholder="e.g. weekends in January"></label>
+        <label>Is this a cover-up?
+          <select name="coverup"><option>No</option><option>Yes</option></select>
+        </label>
+      </div>
+      <p class="hint">Reference photos: after you send this, message your reference photos and a photo of the placement on <a data-href="instagram" target="_blank" rel="noopener">Instagram</a> or <a data-href="messenger" target="_blank" rel="noopener">Messenger</a>. Sharp, high-resolution photos give the best realism.</p>
+      <label class="check"><input type="checkbox" name="adult" required> I am 18 or older and will bring a valid ID.</label>
+      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off">
+      <button class="btn" type="submit">Send request</button>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </section>
+
+  <section id="aftercare" class="section aftercare">
+    <div class="section-head">
+      <h2>Aftercare</h2>
+      <button class="btn btn-ghost btn-small" id="printAftercare" type="button">Print or save as PDF</button>
+    </div>
+    <ol class="care-list" id="careList"></ol>
+  </section>
+
+  <section id="faq" class="section">
+    <div class="section-head"><h2>FAQ</h2></div>
+    <div class="faq" id="faqList"></div>
+  </section>
+
+  <section id="visit" class="section visit">
+    <div>
+      <h2>Visit the studio</h2>
+      <p data-bind="address"></p>
+      <p><a data-href="mapLink" target="_blank" rel="noopener" class="link">Open in Google Maps →</a></p>
+      <table class="hours" id="hours"></table>
+      <div class="contacts" id="contacts"></div>
+    </div>
+    <div class="map" id="map"></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© <span id="year"></span> <span data-bind="name">Valenxia.ink</span> · <span data-bind="artist">Pat Valencia</span></p>
+  <p class="muted small">All work shown is by the artist. Please don't copy designs.</p>
+</footer>
+
+<div class="chat-dock" id="chatDock"></div>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" aria-label="Previous">‹</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption>
+      <div><strong id="lbTitle"></strong> <span class="muted" id="lbMeta"></span></div>
+      <div class="lb-toggle" id="lbToggle" hidden>
+        <button data-v="fresh" class="active">Fresh</button><button data-v="healed">Healed</button>
+      </div>
+    </figcaption>
+  </figure>
+  <button class="lb-nav lb-next" aria-label="Next">›</button>
+</div>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

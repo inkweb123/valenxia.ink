@@ -1,0 +1,92 @@
+{
+  "name": "Valenxia.ink",
+  "artist": "Pat Valencia",
+  "tagline": "Black & grey and color realism tattoos: portraits, animals and florals, done custom.",
+  "about": "I'm Pat Valencia, and I specialize in realism: portraits, animals, florals and anything that should look like a photograph on skin. Every piece is drawn custom from your references, and I'll tell you honestly what size and placement will age best. Write a few more lines here about your experience and what clients can expect.",
+  "artistPhoto": "",
+  "address": "Your street, City, Province",
+  "mapLink": "https://maps.google.com/",
+  "mapEmbed": "",
+  "hours": [
+    {
+      "days": "Tue – Fri",
+      "time": "1:00 PM – 9:00 PM"
+    },
+    {
+      "days": "Sat – Sun",
+      "time": "11:00 AM – 8:00 PM"
+    },
+    {
+      "days": "Mon",
+      "time": "Closed"
+    }
+  ],
+  "phone": "0917 000 0000",
+  "email": "hello@example.com",
+  "instagram": "https://www.instagram.com/valenxia.ink",
+  "facebook": "https://facebook.com/",
+  "messenger": "https://m.me/",
+  "whatsapp": "",
+  "formEndpoint": "",
+  "bookingsOpen": true,
+  "bookingNote": "Now booking January to February. I reply within 48 hours.",
+  "pricing": [
+    {
+      "item": "Shop minimum",
+      "price": "₱2,500"
+    },
+    {
+      "item": "Palm-sized realism",
+      "price": "₱5,000 – ₱8,000"
+    },
+    {
+      "item": "Portrait (per session)",
+      "price": "₱8,000 – ₱12,000"
+    },
+    {
+      "item": "Full day session",
+      "price": "₱15,000"
+    },
+    {
+      "item": "Flash designs",
+      "price": "Fixed, see the flash section"
+    }
+  ],
+  "deposit": "A ₱1,000 non-refundable deposit secures your slot and goes toward the final price.",
+  "faq": [
+    {
+      "q": "How much will my tattoo cost?",
+      "a": "Realism is priced by size, detail and session time. Send a booking request with your references and a photo of the placement, and I'll quote you before anything is booked."
+    },
+    {
+      "q": "How big does a realism tattoo need to be?",
+      "a": "Bigger than most people expect. Fine detail blurs over the years if it's too small, so a portrait face usually needs to be at least palm-sized. I'll suggest the right size for your idea."
+    },
+    {
+      "q": "What makes a good reference photo for a portrait?",
+      "a": "Sharp, well-lit, high resolution, with the face clearly visible and not too small in the frame. Phone screenshots of old photos usually aren't enough. Send the original file if you can."
+    },
+    {
+      "q": "How many sessions will I need?",
+      "a": "Small pieces are done in one session. Larger realism work like sleeves and back pieces is done over several sessions, about 3 to 4 weeks apart."
+    },
+    {
+      "q": "How old do I need to be?",
+      "a": "18 and above, with a valid ID. No exceptions."
+    },
+    {
+      "q": "Can I reschedule?",
+      "a": "Yes, with at least 48 hours notice. Your deposit carries over once."
+    }
+  ],
+  "aftercare": [
+    "Keep the wrap on for 2 to 4 hours, or as instructed.",
+    "Wash gently with lukewarm water and unscented soap. Pat dry with a clean paper towel.",
+    "Apply a thin layer of unscented aftercare balm 2 to 3 times a day.",
+    "Don't scratch or pick at scabs. Let them fall off on their own.",
+    "No swimming, beach, sauna or soaking for 2 weeks.",
+    "Keep it out of direct sun while healing, then use sunscreen to keep it sharp.",
+    "Message me if you see heavy swelling, pus or a fever. See a doctor if it gets worse."
+  ],
+  "viber": ""
+}
